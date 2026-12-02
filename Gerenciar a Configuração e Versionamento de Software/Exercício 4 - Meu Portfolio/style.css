@@ -5,17 +5,13 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
   background-color: #eef2f7;
-  color: #1f2933;
-  line-height: 1.6;
+  color: #1f2937;
 }
 
-.header {
+header {
   background-color: #0f172a;
   color: #ffffff;
-  text-align: center;
-  padding: 36px 20px;
 }
 
 .header p {
