@@ -5,6 +5,10 @@
 }
 
 body {
+<<<<<<< HEAD:Gerenciar a Configuração e Versionamento de Software/Exercício 4 - Meu Portfolio/style.css
+=======
+  font-family: "Space Grotesk", sans-serif;
+>>>>>>> nova-funcionalidade:Gerenciar a Configuração e Versionamento de Software/Exercício 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 - Meu portfolio/style.css
   background-color: #eef2f7;
   color: #1f2937;
 }
