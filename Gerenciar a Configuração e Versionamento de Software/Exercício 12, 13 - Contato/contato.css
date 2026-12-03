@@ -1,6 +1,14 @@
+body,
+button,
+input,
+select,
+textarea {
+  font-family: 'Space Grotesk', Arial, Helvetica, sans-serif;
+}
+
 .contato-lista {
   list-style: none;
-  padding-left: 0 !important;
+  padding-left: 0;
   display: grid;
   gap: 10px;
 }
